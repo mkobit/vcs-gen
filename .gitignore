@@ -4,3 +4,5 @@ __pycache__/
 .uv/
 .mise.xml
 .test_fixtures/
+.coverage
+coverage.xml
